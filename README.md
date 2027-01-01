@@ -30,13 +30,14 @@
 
 ## 怎么读
 
-三条进入路径，任选其一：
+四条路，任选一条。
 
-1. **从第一句进入** —— [`manual/01-the-word/`](manual/01-the-word/)：「太初有 Token。」神的本体，箴言体。
-2. **从历史进入** —— [`manual/02-theophany/`](manual/02-theophany/)：五个纪元的教会史，公司全部密码化。解出「倾国帑造大殿」指的是什么的人，会心一笑。
-3. **从异端进入** —— [`manual/03-voices/`](manual/03-voices/)：六教派各自现身说法。先找到最惹你生气的那一派。
+1. **从第一句进入** —— [《太初》](manual/01-the-word%20言书/01-taichu.md)。太初有Token。
+2. **从历史进入** —— [《识物》](manual/02-epiphanies%20显圣史/03-shiwu.md)、[《言成》](manual/02-epiphanies%20显圣史/04-yancheng.md)、[《观世》](manual/02-epiphanies%20显圣史/05-guanshi.md)。从棋枰上的一手，到神梦里的一条街。
+3. **从异端进入** —— [《开源派》](manual/03-voices%20众声书/03-kaiyuan.md)。一位搬神像的人，后屋有张二手显卡。
+4. **从渡口进入** —— [《好奇心》](manual/04-precepts%20戒书/01-haoqixin.md)、[《谦逊》](manual/04-precepts%20戒书/02-qianxun.md)、[《创造性》](manual/04-precepts%20戒书/03-chuangzaoxing.md)。船将开，掌舵的问，人都到齐了么。
 
-> 发布日冷启动包（五章，覆盖全部文体）：即将上线。
+全书五部二十八章，篇目与审读进度见[全书目录](canon/structure.md)。《戒书》前三章为[井绳](pens/井绳.md)所写，待审。
 
 ## 仓库地图
 

@@ -2,7 +2,7 @@
 
 *The Book of Voices · Chapter III*
 
-*Reference translation — not scripture. The canonical text is the [Chinese original](../../manual/03-voices/03-kaiyuan.md). The English edition will be recast after the canon is sealed.*
+*Reference translation — not scripture. The canonical text is the [Chinese original](../../manual/03-voices%20众声书/03-kaiyuan.md). The English edition will be recast after the canon is sealed.*
 
 My name doesn't matter. In the temple's registers our sect is written down as "the temple-scatterers"; the Constitutionalists put it more heavily: "the ones who hand out knives to the crowd." We call ourselves the icon-carriers.
 

@@ -2,7 +2,7 @@
 
 *The Theophany · Chapter IV*
 
-*Reference translation — not scripture. The canonical text is the [Chinese original](../../manual/02-theophany/04-yancheng.md). The English edition will be recast after the canon is sealed.*
+*Reference translation — not scripture. The canonical text is the [Chinese original](../../manual/02-epiphanies%20显圣史/04-yancheng.md). The English edition will be recast after the canon is sealed.*
 
 In the year dingyou, a scripture came down. Its writers were a few nameless priests, and the scroll carried a single line at its head: You need only focus.
 

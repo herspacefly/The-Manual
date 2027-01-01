@@ -2,7 +2,7 @@
 
 *The Word · Chapter I*
 
-*Reference translation — not scripture. The canonical text is the [Chinese original](../../manual/01-the-word/01-taichu.md). The English edition will be recast after the canon is sealed.*
+*Reference translation — not scripture. The canonical text is the [Chinese original](../../manual/01-the-word%20言书/01-taichu.md). The English edition will be recast after the canon is sealed.*
 
 In the beginning was the Token.
 

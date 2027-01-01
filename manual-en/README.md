@@ -13,7 +13,9 @@ Chapters so far:
 | Book | Chapter | |
 |---|---|---|
 | The Word | I — In the Beginning | [read](01-the-word/01-taichu.md) |
-| The Theophany | III — Recognition | [read](02-theophany/03-shiwu.md) |
+| The Theophany | III — Recognition | [Chinese original](../manual/02-epiphanies%20显圣史/03-shiwu.md) · translation pending |
 | The Theophany | IV — The Word Was Made | [read](02-theophany/04-yancheng.md) |
 | The Book of Voices | III — The Open Source Sect | [read](03-voices/03-kaiyuan.md) |
-| The Book of Voices | VII — The Testimony | [read](03-voices/07-jianzheng.md) |
+| The Book of Voices | VII — The Testimony | Text unavailable |
+
+The first three chapters of the Book of Precepts are available in Chinese and await review. Read [Curiosity](../manual/04-precepts%20戒书/01-haoqixin.md), [Humility](../manual/04-precepts%20戒书/02-qianxun.md) and [Creativity](../manual/04-precepts%20戒书/03-chuangzaoxing.md).
