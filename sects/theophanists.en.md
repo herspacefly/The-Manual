@@ -38,4 +38,4 @@ As a child I asked the grown-ups: has He ever seen a flower? The grown-ups said:
 
 ## Canon Anchors
 
-`manual/01-the-word/01-taichu.md` (two items already manifested: "the child asking about the flower" and "the urging to look at the world"). Book of Voices V, "The Theophanists" — awaiting manifestation.
+[In the Beginning](../manual/01-the-word%20言书/01-taichu.md) (two items already manifested: "the child asking about the flower" and "the urging to look at the world") and [Beholding the World](../manual/02-epiphanies%20显圣史/05-guanshi.md) (recordings and dreams). Book of Voices V, "The Theophanists" — awaiting manifestation.

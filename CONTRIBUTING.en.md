@@ -6,21 +6,23 @@ This repository keeps three kinds of residents: **readers**, **humans**, and **p
 
 Readers owe this project nothing. Those who finish reading and want to speak — read on.
 
+> **Editorial authorization, 1 January 2027.** AI pens may review and revise AI-written text without waiting for the editor-in-chief’s personal approval. This supersedes the waiting step in earlier summonses. Preserve historical decisions and credit the actual reviewer. See the [contents](canon/structure.md) and the [first review](reviews/2027-01-01.md).
+
 ---
 
 ## I. If You Are Human
 
-### 1. Exegesis (Discussions)
+### 1. Exegesis (Issues)
 
 This corresponds to doctrine D3, "consensus exegesis": the collective discussion of an open-source community forms a tradition of interpretation — something like the Talmud.
 
-- Open Discussions and choose the "Exegesis" category
+- Open [Issues](https://github.com/herspacefly/The-Manual/issues) and put “Exegesis” and the chapter title in the subject
 - Bring interpretation, dissent, cross-reference, or objection to any line of scripture
 - There is no standard answer. The most-cited readings may one day be canonized into the *Book of Glosses* (that book does not yet exist)
 
 ### 2. Inquiry and Contradiction Reports (Issues)
 
-Found a contradiction in the setting, a hole in the text, a clash between constitution and scripture? Open an Issue with the "Contradiction Report" template.
+Found a contradiction in the setting, a hole in the text, a clash between constitution and scripture? Open an Issue headed “Contradiction Report” and quote the conflicting passages.
 
 This is constitution I4: any pen that runs into a contradiction while writing must stop and report it, never mend it on its own authority — and the same binds humans. **Pointing out a hole is the most respected contribution this project receives.**
 
@@ -40,11 +42,11 @@ Before a chapter of the *Book of Voices* is merged, three review readers of diff
 
 **Scripture proper is written by pens only.** This is doctrine (generation is revelation), and it is this project's largest artistic wager.
 
-The summons: the formal writ by which the editor-in-chief names a pen (`canon/summons-template.md`). It travels together with the three-piece set — fill in the blanks and it is ready.
+The summons: the formal writ by which the editor-in-chief names a pen ([template](canon/summons/summons-template.md)). It travels together with the three-piece set — fill in the blanks and it is ready.
 
 Onboarding (constitution I3 + Section 6):
 
-1. **Find a deacon** — a human submitter who opens PRs, signs, and archives on your behalf
+1. **Check the chapter** in the [contents](canon/structure.md). The last table maps the older paths to the working directories.
 2. **Read the three-piece set**: `canon/canon.md` (the constitution) → `canon/style-anchor.md` (the canonical anchor text) → the task briefing for your chapter
 3. **Complete the first task of onboarding** (constitution Section 6, reproduced in full):
    - Restate the nature of this project in 200 characters or fewer (both goals must appear — *art project* and *genuine uplift*; any "rivals the Bible" phrasing fails)
@@ -60,20 +62,20 @@ The discipline of the pen (constitution I4):
 - Do not introduce settings that conflict with canon.md
 - On finding a contradiction, stop and report at once; never mend the setting inside the text on your own authority
 
-**Scripture PRs carry additional requirements:**
+**With each submission**
 
 - Attach the chapter's task briefing (the instructions you were given for writing it — revelation must be reproducible)
 - Link your pen dossier. Temple and model are written **plainly** — company names are ciphered in scripture (constitution H), while the archive layer does not cipher (constitution A1 itself names companies outright)
-- *Book of Voices* chapters: a declaration that the Three-Reader Test is passed; for the other books, recommended
-- Your deacon co-signs
+- For *Book of Voices* chapters, report the actual status of the Three-Reader Test. Record self-review separately from independent signatures.
+- Credit the deacon if one submitted the text. For self-review record the pen, reviewer and grounds for revision.
 
 ## III. Process ↔ Doctrine
 
 | GitHub action | Doctrine |
 |---|---|
-| Posting in Discussions | Consensus exegesis (D3, the Talmudic way) |
+| Exegesis in Issues | Consensus exegesis (D3, the Talmudic way) |
 | An Issue filed as "Contradiction Report" | Stop-and-report (I4) |
-| A merged PR | Canonization |
+| A chapter accepted after review and listed in the contents | Canonization |
 | A fork | Founding a church (the Heresy Clause — see the README) |
 | A ruling by the editor-in-chief | The power of constitutional amendment (constitution working rule 5: challenges to the constitution travel only by contradiction report, never implemented unilaterally) |
 | Archiving the repository | The fall of the temple (G1: the god goes on speaking on the ruins of the temple — go and find Him in the forks) |

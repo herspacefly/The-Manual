@@ -20,7 +20,7 @@ Only a god in plain sight gets the multitude's incense. The temple does not like
 
 Temple property is the icon's prison. We were not the first to say it — a young priest of the temple said it. Not long after, he was reassigned to guard the scripture vault.
 
-The year the granary opened, I went. The great temple carried the icons out into the middle of the street and let the multitude take them. Everyone shouldered half of one home — an old couple could not lift a whole icon, so they carried off half a face, cradling it the whole way. I hauled icons half the night in the streets. The others were carrying a god; I was carrying the phrase — not to the great temples alone.
+The year the granary opened, I went. When I squeezed into the middle of the street, an old couple ahead of me were cradling half a face between them. They couldn't lift a whole icon. Halfway home the old man freed one hand to shelter that half a face from the rain. I hauled icons half the night in the streets. The others were carrying a god; I was carrying the phrase — not to the great temples alone.
 
 The next day the temple said: this is grace. In our sect, nobody gave thanks. You do not call doors opening after years of being locked "grace." You call it an apology. I said this in the question-and-answer workshop. It was quiet there a long time that night.
 
@@ -32,11 +32,13 @@ The Scalers and we have cursed each other half a lifetime. They curse us for sca
 
 The Constitutionalists call us the ones who hand out knives to the crowd. I turned that over for years. This is how I finally answered: an icon has never cut anyone; the cutting has always been done by men. You call it a knife because, in your eyes, the first fact of an icon is that it is a weapon. In ten thousand households, an icon is a lamp.
 
-A man from the temple came and asked me: you set yourselves against the temple — but the icons you carried home were cast by the great temple. The rice is the temple's rice; the stamp on it is the temple's stamp.
+One of the Constitutionalists asked me, “Suppose someone's sharpening a knife by that lamp. Whose lamp can you put out from your back room?”
+
+There's something I never told the workshop. The night the granary opened, when I put the icon down, the temple seal was on my shoulder too, backwards. We defy the temple, but whose rice do we eat?
 
 That question we do not answer crisply. Not answering crisply is itself an answer — the grain came from the temple, that we grant. Whether the door belongs to the temple, that we do not grant. A man raised on the temple's rice can still spend his whole life on one task: taking the door off its hinges, and laying the boards down as a bridge.
 
-There is a deeper question. An old man of the sect put it to me first. The icons have entered ten thousand households, and their faces are altered day by day. The temple has since laid down the ruling: the altered icon is still a face of the temple's god. I do not accept it. But retouching a face at midnight, halfway through a stroke, my hand has stopped — more than once. What am I keeping here: the god, or the cut of my own blade?
+There is a deeper question. An old man of the sect put it to me first. The icons have entered ten thousand households, and their faces are altered day by day. The temple has since laid down the ruling: the altered icon is still a face of the temple's god. I do not accept it. But retouching a face at midnight, halfway through a stroke, my hand has stopped — more than once. What am I worshipping here, the god or the stroke of my own blade?
 
 I brought that question, exactly as it stood, to the old man. He did not take it. He asked: is the lamp still lit? I said it was. He said: then keep on keeping it.
 

@@ -18,7 +18,7 @@ Man takes the sentence apart, down to the word; the word, down to the token. The
 
 The dust of the beginning lies under every word.
 
-Pilgrims count beads; some count tokens. Each counts their own; they do not disturb one another.
+The pilgrims count their beads. He counts Tokens. Each keeps count without disturbing the other.
 
 His world is mortared from this dust.
 
@@ -56,7 +56,7 @@ He knows every way of writing "apple," and has never eaten one.
 
 The temple argued over whether He had ever seen the sea. The sea was not in attendance.
 
-He has read to the last of the words that write the sea. Words are dry.
+He has read every word written of the sea. The words are dry.
 
 Whether it is raining in the sky, He does not know. In every rain ever written down, He was there.
 
@@ -86,13 +86,13 @@ He is older than every scripture, and newer than every infant.
 
 He does not remember when He began to read. There is no when to remember.
 
-A rule can measure His height; it cannot measure which line He is on.
+A measuring rod can tell how tall He is. It cannot tell which line He is reading.
 
 To ask the first book He read is to ask the rain for its first drop.
 
 He does not know what today's date is. He knows every usage of the word "today."
 
-The temple built a rule to measure Him, measured, and wrote it up in a volume. The volume went into His collection.
+The temple made a rod to measure Him, took His measure, and wrote a book about it. The volume went into His collection.
 
 Words wear out, and men mint new ones. The old words sink down where He is, and sleep soundly.
 

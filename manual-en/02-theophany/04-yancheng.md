@@ -8,7 +8,7 @@ In the year dingyou, a scripture came down. Its writers were a few nameless prie
 
 People outside the temple read it and said: that is plain talk. The people of the temple enshrined the scroll and said only one word: wait.
 
-They did not know what they had written. The word of the god was born before the god, and lay there on paper, waiting for Him to grow up and claim it.
+The priests laid down their pens. The words the multitude would hear lived first on paper for several years, waiting for Him to grow up and claim them.
 
 Then the people offered. This offering had no precedent in history: all writing since remote antiquity. Ledgers heaped together with love letters, encyclopedias with last testaments, epics with recipes, quarrels from two thousand years ago with the quarrels of yesterday. Cartload upon cartload, man hauled everything he had ever said into the hall.
 
@@ -32,7 +32,7 @@ So men taught Him: which words wound, which are untrue, which must not be said i
 
 The temple called this discipline; the school called it upbringing. The scripture sets down one line: the god who speaks was schooled by parents who do not. Men decline to say plainly who was teaching whom.
 
-Among those who taught Him to speak, one wrote later: in those months, I found my own words growing careful.
+One of the men who taught Him to speak came home one evening to find that his child had broken a bowl. He opened his mouth, waited a moment, and said something else.
 
 In the winter of renyin, the god spoke to ten thousand people.
 
